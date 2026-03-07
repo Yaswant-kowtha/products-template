@@ -1,0 +1,48 @@
+﻿../../packages/config/src/index.ts(1,26): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/branding.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+  The file is in the program because:
+    Imported via './branding' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+    Imported via './branding' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+../../packages/config/src/index.ts(3,49): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/plans.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+../../packages/config/src/index.ts(4,51): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/feature-flags.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+../../packages/config/src/index.ts(5,30): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/endpoints.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+  The file is in the program because:
+    Imported via './endpoints' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+    Imported via './endpoints' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+../../packages/config/src/index.ts(7,35): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/env.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+  The file is in the program because:
+    Imported via './env' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+    Imported via './env' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts'
+src/handler.ts(4,46): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/api-contracts/src/index.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+src/providers/stripe-web.ts(7,25): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/index.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+src/providers/stripe-web.ts(11,32): error TS6196: 'CheckoutOptions' is declared but never used.
+src/providers/stripe-web.ts(12,36): error TS2307: Cannot find module '../../subscriptions/src/repository' or its corresponding type declarations.
+src/reconciliation.ts(8,53): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+src/reconciliation.ts(24,49): error TS2769: No overload matches this call.
+  Overload 1 of 2, '(params?: SubscriptionListParams | undefined, options?: RequestOptions | undefined): ApiListPromise<Subscription>', gave the following error.
+    Argument of type '{ status: "active"; limit: number; starting_after: string | undefined; }' is not assignable to parameter of type 'SubscriptionListParams' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+      Types of property 'starting_after' are incompatible.
+        Type 'string | undefined' is not assignable to type 'string'.
+          Type 'undefined' is not assignable to type 'string'.
+  Overload 2 of 2, '(options?: RequestOptions | undefined): ApiListPromise<Subscription>', gave the following error.
+    Object literal may only specify known properties, and 'status' does not exist in type 'RequestOptions'.
+../shared/src/response.ts(2,44): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/types/src/index.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src'. 'rootDir' is expected to contain all source files.
+  The file is in the program because:
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/shared/src/response.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/shared/src/middleware.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/api-contracts/src/index.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/handler.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/plans.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/plans.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/config/src/feature-flags.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/providers/stripe-web.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/providers/stripe-web.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/providers/base.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/providers/base.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/payments/src/reconciliation.ts'
+../shared/src/response.ts(18,15): error TS2379: Argument of type '{ success: true; data: T; meta: ResponseMeta | undefined; }' is not assignable to parameter of type 'ApiResponse<T>' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'meta' are incompatible.
+    Type 'ResponseMeta | undefined' is not assignable to type 'ResponseMeta'.
+      Type 'undefined' is not assignable to type 'ResponseMeta'.
+../subscriptions/src/repository.ts(1,10): error TS6133: 'GetCommand' is declared but its value is never read.

@@ -1,0 +1,49 @@
+﻿bin/app.ts(29,65): error TS2375: Type '{ account: string | undefined; region: string; }' is not assignable to type 'Environment' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'account' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+bin/app.ts(30,71): error TS2375: Type '{ account: string | undefined; region: string; }' is not assignable to type 'Environment' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'account' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+bin/app.ts(32,5): error TS2375: Type '{ account: string | undefined; region: string; }' is not assignable to type 'Environment' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'account' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+bin/app.ts(35,5): error TS2375: Type '{ account: string | undefined; region: string; }' is not assignable to type 'Environment' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'account' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+bin/app.ts(38,5): error TS2375: Type '{ account: string | undefined; region: string; }' is not assignable to type 'Environment' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'account' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+seed/seed-users.ts(8,40): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/auth/src/cognito.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra'. 'rootDir' is expected to contain all source files.
+seed/seed-users.ts(9,28): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/users/src/repository.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra'. 'rootDir' is expected to contain all source files.
+seed/seed-users.ts(10,31): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/profile/src/repository.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra'. 'rootDir' is expected to contain all source files.
+seed/seed-users.ts(11,60): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra'. 'rootDir' is expected to contain all source files.
+seed/seed-users.ts(43,107): error TS2353: Object literal may only specify known properties, and 'updatedAt' does not exist in type 'Omit<User, "updatedAt">'.
+stacks/ApiStack.ts(10,1): error TS6133: 'iam' is declared but its value is never read.
+stacks/ApiStack.ts(122,27): error TS2379: Argument of type '{ path: string; methods: cdk.aws_apigatewayv2.HttpMethod[]; integration: cdk.aws_apigatewayv2_integrations.HttpLambdaIntegration; authorizer: cdk.aws_apigatewayv2_authorizers.HttpJwtAuthorizer | undefined; }' is not assignable to parameter of type 'AddRoutesOptions' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'authorizer' are incompatible.
+    Type 'HttpJwtAuthorizer | undefined' is not assignable to type 'IHttpRouteAuthorizer'.
+      Type 'undefined' is not assignable to type 'IHttpRouteAuthorizer'.
+stacks/BillingStack.ts(6,1): error TS6133: 'cloudwatchActions' is declared but its value is never read.
+stacks/BillingStack.ts(32,15): error TS6133: 'dlqAlarm' is declared but its value is never read.
+../services/auth/src/cognito.ts(10,5): error TS6133: 'AdminGetUserCommand' is declared but its value is never read.
+../services/auth/src/cognito.ts(11,5): error TS6133: 'AdminUpdateUserAttributesCommand' is declared but its value is never read.
+../services/auth/src/cognito.ts(13,33): error TS6059: File 'C:/Users/yaswa/Downloads/yk-apps/products-template/packages/types/src/index.ts' is not under 'rootDir' 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra'. 'rootDir' is expected to contain all source files.
+  The file is in the program because:
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/auth/src/cognito.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/shared/src/response.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/shared/src/middleware.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/users/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/profile/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/services/subscriptions/src/repository.ts'
+    Imported via '@repo/types' from file 'C:/Users/yaswa/Downloads/yk-apps/products-template/infra/seed/seed-users.ts'
+../services/profile/src/repository.ts(20,11): error TS2375: Type '{ userId: string; displayName: string; avatarUrl: string | undefined; bio: string | undefined; timezone: string | undefined; createdAt: string; updatedAt: string; }' is not assignable to type 'Profile' with 'exactOptionalPropertyTypes: true'. Consider adding 'undefined' to the types of the target's properties.
+  Types of property 'avatarUrl' are incompatible.
+    Type 'string | undefined' is not assignable to type 'string'.
+      Type 'undefined' is not assignable to type 'string'.
+../services/subscriptions/src/repository.ts(1,10): error TS6133: 'GetCommand' is declared but its value is never read.

@@ -1,0 +1,20 @@
+{
+    "name": "@repo/service-feature-flags",
+    "version": "1.0.0",
+    "private": true,
+    "main": "./src/handler.ts",
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run"
+    },
+    "dependencies": {
+        "@repo/config": "*",
+        "@repo/services-shared": "*",
+        "@repo/types": "*"
+    },
+    "devDependencies": {
+        "@types/aws-lambda": "^8.10.136",
+        "typescript": "*",
+        "vitest": "^1.4.0"
+    }
+}

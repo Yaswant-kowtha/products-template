@@ -1,0 +1,41 @@
+{
+  "name": "products-template",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "app",
+    "website",
+    "apps/*",
+    "infra",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "preflight": "node scripts/preflight.mjs",
+    "postdeploy": "node scripts/post-deploy.mjs",
+    "dev": "bash scripts/dev.sh",
+    "build": "turbo run build",
+    "test": "npx vitest run",
+    "test:integration": "bash scripts/run-integration-tests.sh",
+    "test:e2e": "bash scripts/run-e2e.sh",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "deploy:dev": "bash scripts/deploy-dev.sh",
+    "deploy:staging": "bash scripts/deploy-staging.sh",
+    "destroy:dev": "bash scripts/destroy-dev.sh",
+    "seed": "ts-node infra/seed/seed-users.ts && ts-node infra/seed/seed-data.ts"
+  },
+  "devDependencies": {
+    "@typescript-eslint/eslint-plugin": "^7.0.0",
+    "@typescript-eslint/parser": "^7.0.0",
+    "eslint": "^8.57.0",
+    "prettier": "^3.2.5",
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}

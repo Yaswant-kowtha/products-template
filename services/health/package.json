@@ -1,0 +1,16 @@
+{
+    "name": "@repo/service-health",
+    "version": "1.0.0",
+    "private": true,
+    "main": "./src/handler.ts",
+    "scripts": {
+        "typecheck": "tsc --noEmit"
+    },
+    "dependencies": {
+        "@repo/services-shared": "*"
+    },
+    "devDependencies": {
+        "@types/aws-lambda": "^8.10.136",
+        "typescript": "*"
+    }
+}
